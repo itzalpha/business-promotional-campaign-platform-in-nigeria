@@ -1,1 +1,0 @@
-# business-promotional-campaign-platform-in-nigeria
